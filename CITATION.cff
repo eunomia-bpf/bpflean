@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this software when using bpflean."
+title: "bpflean: An executable eBPF ISA specification in Lean 4"
+type: software
+authors:
+  - name: "bpflean contributors"
+repository-code: "https://github.com/eunomia-bpf/bpflean"
+license: Apache-2.0
