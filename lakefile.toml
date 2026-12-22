@@ -1,0 +1,25 @@
+name = "bpflean"
+version = "0.1.0"
+defaultTargets = ["Bpf", "Tests", "bpflean-conformance", "bpflean-axioms"]
+
+[leanOptions]
+relaxedAutoImplicit = false
+autoImplicit = false
+pp.unicode.fun = true
+
+[[lean_lib]]
+name = "Bpf"
+
+[[lean_lib]]
+name = "Tests"
+
+[[lean_lib]]
+name = "AxiomSelftest"
+
+[[lean_exe]]
+name = "bpflean-conformance"
+root = "Main"
+
+[[lean_exe]]
+name = "bpflean-axioms"
+root = "AxiomGate"
